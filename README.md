@@ -84,3 +84,21 @@ Le projet suit les étapes fondamentales de la science des données :
 ├── lab_jupyter_launch_site_location.ipynb    # Notebook cartes interactives Folium
 ├── SpaceX_Machine_Learning_Prediction.ipynb  # Notebook Classification & ML
 └── README.md                                 # Documentation du projet
+
+💻 Configuration & Installation
+Prérequis:
+Python 3.10+
+Jupyter Notebook / VS Code
+
+Installation des dépendances:
+```python
+pip install pandas numpy matplotlib seaborn scikit-learn folium dash plotly sqlite3 beautifulsoup4 requests
+```
+Lancement du Dashboard Plotly Dash:
+```python
+python spacex_dash_app.py
+```
+👨‍💻 Auteur
+Didier Dubois
+IBM Data Science Professional Certificate Capstone Project (2026)
+Dépôt officiel GitHub : Did-web/IBM_data_science_SpaceX
